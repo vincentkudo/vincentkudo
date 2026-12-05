@@ -5,7 +5,7 @@
 **Junior Software Engineer** · Java · Golang · Node.js · React  
 Looking for **Backend / Fullstack** roles in **HCMC**
 
-Software engineer with **2 years** of experience. Full-stack at GESO (Spring Boot + React / Next.js)
+Software engineer with **2 years** of experience. Previously worked full-stack at GESO (Spring Boot + React / Next.js)
 for ERP / DMS in production at **NutiFood**, **VitaDairy**, and **Rohto**. Also build with
 **Go** (go-zero / gRPC) and **Node.js** (Express) on personal and side projects.
 
@@ -46,7 +46,7 @@ TOEIC 770
 
 ## Experience
 
-**GESO — ERP & DMS** · Software Engineer · Jan 2025 – Present
+**GESO — ERP & DMS** · Software Engineer · Jan 2025 – Nov 2026
 
 Own the sales-order lifecycle for NutiFood, VitaDairy, and Rohto: create / confirm / deliver / return,
 gift stock rules, Excel + KPI flows, and production deploy (Docker, Nginx, GitHub Actions, S3, EC2).
@@ -55,7 +55,7 @@ gift stock rules, Excel + KPI flows, and production deploy (Docker, Nginx, GitHu
 
 | Project | Stack | What I built |
 | --- | --- | --- |
-| [Cinema_BE](https://github.com/vincentkudo/Cinema_BE) · [demo](https://cinema-star-ten.vercel.app) | **Java** · Spring Boot · Envoy · Redis · Kafka · gRPC | Cinema booking microservices. Envoy gateway with ext_authz. Checkout uses Saga + Outbox so a failed payment does not keep the seat or charge twice. |
+| [CinemaStar backend](https://github.com/vincentkudo/Cinema_BE) · [Frontend demo](https://cinestar-fe.vercel.app/movies) | **Java** · Spring Boot · Envoy · Redis · Kafka · gRPC · Azure OpenAI | Built booking and payment microservices with Saga, Kafka transactional outbox, and idempotent checkout retries. Built an Azure OpenAI chatbot that uses conversation context to select an API, generates structured arguments, and answers using movie and showtime data returned by the API. The public demo hosts the frontend. |
 | [MoneyTracking_BE](https://github.com/vincentkudo/MoneyTracking_BE) · [FE](https://github.com/vincentkudo/MoneyTracking_FE) | **Go** · gRPC · React · GitHub Actions | Go gRPC microservices + React UI; CI/CD with GitHub Actions. |
 | [CampusSocial_BE](https://github.com/vincentkudo/CampusSocial_BE) · [FE](https://github.com/vincentkudo/CampusSocial_FE) · [Admin](https://github.com/vincentkudo/CampusSocial_ADMIN) · [demo](https://ccnpmm-project-fe.vercel.app) | **Node.js** · Express · React · Next.js · Redis · Elasticsearch · WebRTC | 1:1 and group chat end to end (Socket.IO rooms, paginated history) + WebRTC video. Auth, posts, search; APIs return only name/avatar. |
 | [Roomlink_BE](https://github.com/vincentkudo/Roomlink_BE) · [Roomlink_FE](https://github.com/vincentkudo/Roomlink_FE) · [demo](https://room-link-sigma.vercel.app/) | **Node.js** · React · SQL | Dorm booking for students and admins: registration, transfer, bills, MoMo / VNPay, vehicle and health flows. |
