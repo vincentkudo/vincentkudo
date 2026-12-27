@@ -33,3 +33,9 @@ Built and maintained full-stack ERP/DMS features using Java/Spring Boot, React/N
 **Frontend & tools:** React, Next.js, Docker, Git, GitHub Actions
 
 TOEIC Listening & Reading: 770/990
+
+## Education
+
+**HCMUTE** · Information Technology · GPA **3.84/4.00 (9.17/10)**
+
+**Valedictorian** · Information Technology program · December 2026
